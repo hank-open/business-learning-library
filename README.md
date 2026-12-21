@@ -33,7 +33,7 @@ GitHub Pages 使用 GitHub Actions。合并至 `main` 后，工作流先运行�
 
 ## 重新打包
 
-构建需要本地已生成的三套译稿目录；它们不属于本仓库的私有数据依赖，也不会由CI访问。
+重新打包需要本地已生成的三套译稿目录；CI只校验和部署已打包的公开文件，无需访问本地源目录。
 
 ```sh
 python3 -m pip install -r requirements-build.txt
