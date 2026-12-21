@@ -1,0 +1,8 @@
+* text=auto
+# Markdown hard line breaks intentionally retain two spaces at line endings.
+*.md text eol=lf whitespace=-blank-at-eol
+# Generated reading files retain upstream text formatting.
+public/** whitespace=-blank-at-eol
+*.epub -text
+*.jpg -text
+*.png -text

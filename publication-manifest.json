@@ -1,0 +1,48 @@
+{
+  "built_at": "2026-12-21T23:54:07.241143+08:00",
+  "books": [
+    {
+      "id": "business",
+      "title": "商业导论",
+      "subtitle": "Introduction to Business · 第一版",
+      "scope": "17章 · 附录、索引与参考文献",
+      "authors": "Lawrence J. Gitman、Carl McDaniel、Amit Shah、Monique Reece、Linda Koffel、Bethann Talsma、James C. Hyatt",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://openstax.org/books/introduction-business/pages/1-introduction",
+      "edition": "4e09771f-a8aa-40ce-9063-aa58cc24e77f@9d3b8c4",
+      "pages": 267,
+      "epub_bytes": 32761283,
+      "asset_count": 152
+    },
+    {
+      "id": "economics",
+      "title": "经济学原理",
+      "subtitle": "Principles of Economics 3e · 第三版",
+      "scope": "34章 · 5个附录、自测题答案与索引",
+      "authors": "Steven A. Greenlaw、David Shapiro、Daniel MacDonald",
+      "license": "CC BY-NC-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source_url": "https://openstax.org/books/principles-economics-3e/pages/1-introduction",
+      "edition": "4c34671f-b057-4918-8796-38ca1b2f4151@d5cadb4",
+      "pages": 419,
+      "epub_bytes": 19925126,
+      "asset_count": 352
+    },
+    {
+      "id": "accounting",
+      "title": "财务与管理会计导论",
+      "subtitle": "MIT 15.501 · 2004年春季课程",
+      "scope": "54份公开PDF · 725页及课程说明",
+      "authors": "Sugata Roychowdhury；Massachusetts Institute of Technology / MIT OpenCourseWare",
+      "license": "CC BY-NC-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source_url": "https://ocw.mit.edu/courses/15-501-introduction-to-financial-and-managerial-accounting-spring-2004/",
+      "edition": "MIT-15.501-Spring-2004",
+      "pages": 732,
+      "epub_bytes": 47515335,
+      "asset_count": 725
+    }
+  ],
+  "source_policy": "Only prepared reading pages, reading assets and public download files; no private repository history, research files or translation caches."
+}
